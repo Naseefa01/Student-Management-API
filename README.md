@@ -28,23 +28,23 @@ This project allows users to perform CRUD (Create, Read, Update, Delete) operati
 
 # API Endpoints
 
-Method| Endpoint| Description
-POST| "/students"| Add a student
-GET| "/students"| Get all students
-GET| "/students/{student_id}"| Get a student by ID
-PUT| "/students/{student_id}"| Update student details
-DELETE| "/students/{student_id}"| Delete a student
+- Method| Endpoint| Description
+- POST| "/students"| Add a student
+- GET| "/students"| Get all students
+- GET| "/students/{student_id}"| Get a student by ID
+- PUT| "/students/{student_id}"| Update student details
+- DELETE| "/students/{student_id}"| Delete a student
 
 # Project Structure
 
-Student-Management-API/
-│
-├── fmain.py
-├── database.py
-├── requirements.txt
-├── .gitignore
-├── README.md
-└── Sqlf.sql
+- Student-Management-API/
+- │
+- ├── fmain.py
+- ├── database.py
+- ├── requirements.txt
+- ├── .gitignore
+- ├── README.md
+- └── Sqlf.sql
 
 # Setup and Installation
 
